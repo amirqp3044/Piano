@@ -1,0 +1,106 @@
+html,body {
+    font-size: 16px;
+}
+
+body {
+    background-color: black;
+    color: white;
+}
+
+.header-text {
+    font-size: 2.5rem;
+    display: flex;
+    justify-content: center;
+    font-weight: bold;
+    /* align-items: center; */
+    margin-top: 2rem;
+}
+
+.now-playing {
+    font-size: 4.5rem;
+    display: flex;
+    justify-content: center;
+    font-weight: bold;
+    margin: 2rem 0;
+}
+
+.keys {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    height: 100%;
+    /* margin-top: 5rem; */
+    gap: .5rem;
+    margin: 5rem 35rem;
+}
+
+.key {
+    /* color: black; */
+    background: white;
+    padding: 17rem 1.75rem 1rem 1.75rem;
+    border-radius: .3rem;
+    position: relative;
+    z-index: 0;
+    color: transparent;
+    transition: color 1s ease;
+    transition: all .15s ease;
+    outline: none;
+    user-select: none;
+}
+
+.sharp {
+    /* color: white !important; */
+    background: black !important;
+    position: absolute;
+    top: 250px;
+    z-index: 2 !important;
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+    padding-top: 7rem !important;
+}
+
+.key[data-key="87"] {
+    left: 32.5%;
+    padding-left: .75rem !important;
+    padding-right: .75rem !important;
+}
+
+.key[data-key="69"] {
+    left: 36.5%;
+}
+
+.key[data-key="84"] {
+    left: 45%;
+}
+
+.key[data-key="89"] {
+    left: 49%;
+}
+
+.key[data-key="85"] {
+    left: 53.5%;
+}
+
+.key[data-key="79"] {
+    left: 61.5%;
+}
+
+.key[data-key="80"] {
+    left: 65.5%;
+}
+
+.key.playing {
+    outline: 5px solid rgb(117, 179, 241);
+    scale: .95;
+}
+
+.keys:hover .key {
+    color: rgba(0,0,0, .7);
+
+}
+
+.keys:hover .sharp {
+    color: rgba(255,255,255, .8);
+}
